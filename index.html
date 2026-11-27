@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>合同会社kahana – 訪問看護ステーションkahana・整体院kahana（島根県出雲市）</title>
+  <meta name="description" content="訪問看護ステーションkahanaは、0〜18歳のお子さんの不登校、発達特性、登校や集団生活への不安に寄り添います。妊活・産前産後・赤ちゃんの体のお悩みは整体院でご相談ください。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>
+    /* 初回表示のみローディング演出（同じセッション内の2ページ目以降・動きを減らす設定では出さない） */
+    (function () {
+      try {
+        if (sessionStorage.getItem('kahana-loaded') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        document.documentElement.classList.add('is-loading', 'hero-hold');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="home">
+
+  <!-- 初回ローディング：種が落ちて芽が出て、つぼみがゆれて、花がひらく（約3.5秒） -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <span class="pl-blob pl-blob--pink"></span>
+    <span class="pl-blob pl-blob--mint"></span>
+    <span class="pl-blob pl-blob--peach"></span>
+    <span class="pl-fall" style="--x:18%; --d:1.9s; --r:200deg; --c:#f7c6d3"></span>
+    <span class="pl-fall" style="--x:34%; --d:2.15s; --r:-160deg; --c:#fde1c8"></span>
+    <span class="pl-fall" style="--x:62%; --d:2.0s; --r:180deg; --c:#f2b4c6"></span>
+    <span class="pl-fall" style="--x:78%; --d:2.3s; --r:-220deg; --c:#fbd9e2"></span>
+    <span class="pl-fall" style="--x:48%; --d:2.45s; --r:240deg; --c:#f7c6d3"></span>
+    <span class="pl-fall" style="--x:88%; --d:2.6s; --r:-180deg; --c:#fde1c8"></span>
+    <span class="pl-fall" style="--x:8%; --d:2.5s; --r:160deg; --c:#f2b4c6"></span>
+    <div class="page-loader__inner">
+      <svg class="page-loader__flower" viewBox="0 0 200 200" width="200" height="200">
+        <ellipse class="pl-ground" cx="100" cy="173" rx="48" ry="8"/>
+          <path class="pl-ministem" style="--d:1.85s" d="M62 172 C 61 168 64 164 62 160" pathLength="1"/>
+          <g transform="translate(62 159)"><g class="pl-mini" style="--d:2.1s" fill="#f7c6d3"><circle cx="0.0" cy="-4.2" r="3.6"/><circle cx="4.0" cy="-1.3" r="3.6"/><circle cx="2.5" cy="3.4" r="3.6"/><circle cx="-2.5" cy="3.4" r="3.6"/><circle cx="-4.0" cy="-1.3" r="3.6"/><circle r="2.6" fill="#f5c062"/></g></g>
+          <path class="pl-ministem" style="--d:2.05s" d="M139 172 C 138 168 141 164 139 160" pathLength="1"/>
+          <g transform="translate(139 159)"><g class="pl-mini" style="--d:2.3s" fill="#fde1c8"><circle cx="0.0" cy="-4.2" r="3.6"/><circle cx="4.0" cy="-1.3" r="3.6"/><circle cx="2.5" cy="3.4" r="3.6"/><circle cx="-2.5" cy="3.4" r="3.6"/><circle cx="-4.0" cy="-1.3" r="3.6"/><circle r="2.6" fill="#f5c062"/></g></g>
+        <ellipse class="pl-seed" cx="100" cy="166" rx="5" ry="6.5"/>
+        <g class="pl-plant">
+          <path class="pl-stem" d="M100 168 C 97 148 104 124 100 94" pathLength="1"/>
+          <path class="pl-leaf pl-leaf--l" d="M100 148 C 89 139 77 139 70 144 C 77 153 91 154 100 148 Z"/>
+          <path class="pl-leaf pl-leaf--r" d="M101 128 C 111 117 124 116 131 121 C 124 131 110 133 101 128 Z"/>
+          <g transform="translate(100 92)">
+            <g class="pl-bud">
+              <path d="M0 2 C -10 -4 -11 -18 0 -26 C 11 -18 10 -4 0 2 Z" fill="#f2b4c6"/>
+              <path d="M0 2 C -9 -1 -11 -9 -8 -14 C -4 -8 -2 -3 0 2 Z M0 2 C 9 -1 11 -9 8 -14 C 4 -8 2 -3 0 2 Z" fill="#7fb59b"/>
+            </g>
+            <circle class="pl-ripple" r="30"/>
+            <g class="pl-head">
+              <g transform="rotate(0)"><path class="pl-petal" style="--i:0" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(72)"><path class="pl-petal" style="--i:1" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(144)"><path class="pl-petal" style="--i:2" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(216)"><path class="pl-petal" style="--i:3" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(288)"><path class="pl-petal" style="--i:4" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(36) scale(0.55)"><path class="pl-petal pl-petal--inner" style="--i:0" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(108) scale(0.55)"><path class="pl-petal pl-petal--inner" style="--i:1" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(180) scale(0.55)"><path class="pl-petal pl-petal--inner" style="--i:2" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(252) scale(0.55)"><path class="pl-petal pl-petal--inner" style="--i:3" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <g transform="rotate(324) scale(0.55)"><path class="pl-petal pl-petal--inner" style="--i:4" d="M0 0 C -7 -5 -17 -17 -17 -29 C -17 -37 -10 -42 -4 -41 L 0 -35 L 4 -41 C 10 -42 17 -37 17 -29 C 17 -17 7 -5 0 0 Z"/></g>
+              <circle class="pl-core" r="6.5"/>
+              <circle class="pl-stamen" style="--i:0" cx="0.0" cy="-9.0" r="1.6"/>
+              <circle class="pl-stamen" style="--i:1" cx="6.4" cy="-6.4" r="1.6"/>
+              <circle class="pl-stamen" style="--i:2" cx="9.0" cy="-0.0" r="1.6"/>
+              <circle class="pl-stamen" style="--i:3" cx="6.4" cy="6.4" r="1.6"/>
+              <circle class="pl-stamen" style="--i:4" cx="0.0" cy="9.0" r="1.6"/>
+              <circle class="pl-stamen" style="--i:5" cx="-6.4" cy="6.4" r="1.6"/>
+              <circle class="pl-stamen" style="--i:6" cx="-9.0" cy="0.0" r="1.6"/>
+              <circle class="pl-stamen" style="--i:7" cx="-6.4" cy="-6.4" r="1.6"/>
+            </g>
+              <g class="pl-spark" style="--tx:-62px; --ty:-30px; --i:0" fill="#f2a7bd"><path d="M0 2.2 C -3.4 -0.6 -3.2 -4 0 -2.6 C 3.2 -4 3.4 -0.6 0 2.2 Z" transform="scale(1.9)"/></g>
+              <g class="pl-spark" style="--tx:58px; --ty:-40px; --i:1" fill="#f4ae76"><path d="M0 -4.5 L1.1 -1.1 L4.5 0 L1.1 1.1 L0 4.5 L-1.1 1.1 L-4.5 0 L-1.1 -1.1 Z" transform="scale(1.3)"/></g>
+              <g class="pl-spark" style="--tx:-46px; --ty:34px; --i:2" fill="#78b99c"><circle r="3"/></g>
+              <g class="pl-spark" style="--tx:64px; --ty:22px; --i:3" fill="#eba4b8"><path d="M0 2.2 C -3.4 -0.6 -3.2 -4 0 -2.6 C 3.2 -4 3.4 -0.6 0 2.2 Z" transform="scale(1.9)"/></g>
+              <g class="pl-spark" style="--tx:0px; --ty:-70px; --i:4" fill="#f7c6d3"><path d="M0 -4.5 L1.1 -1.1 L4.5 0 L1.1 1.1 L0 4.5 L-1.1 1.1 L-4.5 0 L-1.1 -1.1 Z" transform="scale(1.3)"/></g>
+              <g class="pl-spark" style="--tx:-72px; --ty:0px; --i:5" fill="#f4ae76"><circle r="3"/></g>
+              <g class="pl-spark" style="--tx:40px; --ty:-66px; --i:6" fill="#eba4b8"><path d="M0 2.2 C -3.4 -0.6 -3.2 -4 0 -2.6 C 3.2 -4 3.4 -0.6 0 2.2 Z" transform="scale(1.9)"/></g>
+              <g class="pl-spark" style="--tx:-30px; --ty:-64px; --i:7" fill="#9fd0b8"><path d="M0 -4.5 L1.1 -1.1 L4.5 0 L1.1 1.1 L0 4.5 L-1.1 1.1 L-4.5 0 L-1.1 -1.1 Z" transform="scale(1.3)"/></g>
+              <g class="pl-spark" style="--tx:72px; --ty:-6px; --i:8" fill="#f7c6d3"><circle r="3"/></g>
+              <g class="pl-spark" style="--tx:26px; --ty:44px; --i:9" fill="#f4ae76"><path d="M0 -4.5 L1.1 -1.1 L4.5 0 L1.1 1.1 L0 4.5 L-1.1 1.1 L-4.5 0 L-1.1 -1.1 Z" transform="scale(1.3)"/></g>
+          </g>
+        </g>
+      </svg>
+      <p class="page-loader__word"><span style="--i:0">k</span><span style="--i:1">a</span><span style="--i:2">h</span><span style="--i:3">a</span><span style="--i:4">n</span><span style="--i:5">a</span></p>
+      <p class="page-loader__sub">人生の分岐点に、安心できる相談先を。</p>
+      <span class="page-loader__bar"></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#content">本文へ移動</a>
+
+  <!-- ==================== SITE HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="site-logo" href="index.html" aria-label="合同会社kahana トップページ">
+        <img
+          class="site-logo__image"
+          src="assets/images/kahana-logo-final.png"
+          alt="KAHANA 人生の分岐点 新しい一歩を踏み出す場所"
+          width="240"
+          height="54"
+        >
+      </a>
+
+      <nav class="global-nav-desktop" aria-label="メインナビゲーション">
+        <ul class="global-nav__list">
+          <li><a href="homecare.html">訪問看護</a></li>
+          <li><a href="seitai.html">整体院</a></li>
+          <li><a href="voice.html">お客様の声</a></li>
+          <li><a href="faq.html">よくある質問</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-cta" data-line-modal="homecare">
+          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>LINE相談</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="メニューを開く"
+        >
+          <span class="nav-toggle__bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="nav-toggle__label" id="nav-toggle-label">メニュー</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE / TABLET DRAWER ==================== -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="モバイルナビゲーション" hidden>
+    <div class="mobile-drawer__head">
+      <span class="mobile-drawer__title">メニュー</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="メニューを閉じる">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer__body">
+      <ul class="drawer-nav-list">
+        <li>
+          <a href="index.html" class="drawer-nav-link" aria-current="page">
+            <span class="drawer-nav-link__text">
+              <strong>トップページ</strong>
+              <small>kahanaのご案内・ご相談窓口</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="homecare.html" class="drawer-nav-link">
+            <span class="drawer-nav-link__text">
+              <strong>訪問看護</strong>
+              <small>0〜18歳の不登校・発達特性のサポート</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="seitai.html" class="drawer-nav-link">
+            <span class="drawer-nav-link__text">
+              <strong>整体院</strong>
+              <small>妊活・産前産後・赤ちゃんの体のお悩み</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="voice.html" class="drawer-nav-link">
+            <span class="drawer-nav-link__text">
+              <strong>お客様の声</strong>
+              <small>ご相談・ご利用いただいた方の体験記</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="faq.html" class="drawer-nav-link">
+            <span class="drawer-nav-link__text">
+              <strong>よくある質問</strong>
+              <small>利用方法や制度・ご相談前の疑問</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="drawer-nav-link">
+            <span class="drawer-nav-link__text">
+              <strong>お問い合わせ</strong>
+              <small>迷っている段階でもお気軽にどうぞ</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <div class="drawer-cta-group">
+        <p class="drawer-cta-note">まずはLINEでお気軽にご相談ください</p>
+        <button type="button" class="button button--primary button--full" data-line-modal="homecare">訪問看護をLINEで相談</button>
+        <button type="button" class="button button--secondary button--full" data-line-modal="seitai">整体院をLINEで相談</button>
+      </div>
+
+      <div class="drawer-policies">
+        <p class="drawer-policies__label">各種ポリシー</p>
+        <ul>
+          <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+          <li><a href="security-policy.html">情報セキュリティポリシー</a></li>
+          <li><a href="cancel-policy.html">キャンセルポリシー</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="content" class="site-main">
+
+    <!-- 1. HERO (Botanical Floral Animation instead of person photo) -->
+    <section class="hero" id="top">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--pill">人生の分岐点に、安心できる相談先を。</p>
+          <h1>不登校・発達特性のある<br class="br-pc">お子さんとご家族のそばへ。</h1>
+          <p class="hero__lead">
+            訪問看護ステーションkahanaは、0〜18歳のお子さんの不登校、発達特性、登校や集団生活への不安に寄り添います。妊活・産前産後・赤ちゃんの体のお悩みは整体院でご相談ください。
+          </p>
+          <div class="hero__points" aria-label="kahanaの相談先">
+            <span class="hero__point hero__point--primary">
+              <span class="dot" aria-hidden="true"></span>
+              不登校・発達特性は訪問看護へ
+            </span>
+            <span class="hero__point hero__point--secondary">
+              <span class="dot" aria-hidden="true"></span>
+              妊活・産前産後・赤ちゃんは整体院へ
+            </span>
+          </div>
+          <div class="button-row">
+            <button type="button" class="button button--primary" data-line-modal="homecare">
+              <span>訪問看護をLINEで相談</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <button type="button" class="button button--secondary" data-line-modal="seitai">
+              <span>整体院をLINEで相談</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero visual: 芽が伸び、葉がひらき、花が咲くボタニカルアニメーション -->
+        <figure class="hero-visual">
+          <div class="hero-floral" id="hero-floral" role="img" aria-label="茎が伸びて花がひらき、花びらがやさしく舞うアニメーション">
+            <svg class="floral-svg hf" viewBox="0 0 480 580" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="hfPink" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0%" stop-color="#e48aa5"/>
+                  <stop offset="45%" stop-color="#f3b8c9"/>
+                  <stop offset="100%" stop-color="#fff2f5"/>
+                </linearGradient>
+                <linearGradient id="hfPeach" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0%" stop-color="#e99558"/>
+                  <stop offset="50%" stop-color="#f8c9a0"/>
+                  <stop offset="100%" stop-color="#fff6ec"/>
+                </linearGradient>
+                <linearGradient id="hfCream" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0%" stop-color="#bfdccd"/>
+                  <stop offset="55%" stop-color="#f1f8f3"/>
+                  <stop offset="100%" stop-color="#ffffff"/>
+                </linearGradient>
+                <linearGradient id="hfLeaf" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#5a977d"/>
+                  <stop offset="100%" stop-color="#a6d0bb"/>
+                </linearGradient>
+                <linearGradient id="hfBlade" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0%" stop-color="#6ea58c"/>
+                  <stop offset="100%" stop-color="#b7d8c6"/>
+                </linearGradient>
+                <radialGradient id="hfCore" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#fff4cc"/>
+                  <stop offset="60%" stop-color="#efb862"/>
+                  <stop offset="100%" stop-color="#d88a3e"/>
+                </radialGradient>
+                <radialGradient id="hfSun" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#fff6e6" stop-opacity="1"/>
+                  <stop offset="55%" stop-color="#fde9e4" stop-opacity="0.7"/>
+                  <stop offset="100%" stop-color="#fbe4e6" stop-opacity="0"/>
+                </radialGradient>
+
+                <!-- 桜型の花びら（先端に切れ込み）。原点が花びらの付け根 -->
+                <path id="hfPetal" d="M0 0 C -9 -6 -24 -24 -24 -42 C -24 -54 -14 -62 -6 -60 L 0 -52 L 6 -60 C 14 -62 24 -54 24 -42 C 24 -24 9 -6 0 0 Z"/>
+                <!-- 丸い花びら（アネモネ系） -->
+                <path id="hfPetalRound" d="M0 0 C -11 -8 -15 -30 -9 -41 C -5 -49 5 -49 9 -41 C 15 -30 11 -8 0 0 Z"/>
+                <!-- 葉（原点が付け根、右向き） -->
+                <g id="hfLeafShape">
+                  <path d="M0 0 C 12 -13 34 -17 58 -5 C 37 8 14 9 0 0 Z" fill="url(#hfLeaf)"/>
+                  <path d="M2 -1 C 20 -5 38 -6 54 -5" stroke="#eaf5ef" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.7"/>
+                </g>
+                <!-- しべ -->
+                <g id="hfStamens">
+                  <path d="M0 0L0 -16M0 0L9.4 -12.9M0 0L15.2 -4.9M0 0L15.2 4.9M0 0L9.4 12.9M0 0L0 16M0 0L-9.4 12.9M0 0L-15.2 4.9M0 0L-15.2 -4.9M0 0L-9.4 -12.9" stroke="#d98a5f" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/>
+                  <g fill="#e6a445">
+                    <circle cx="0" cy="-16" r="1.7"/><circle cx="9.4" cy="-12.9" r="1.7"/><circle cx="15.2" cy="-4.9" r="1.7"/><circle cx="15.2" cy="4.9" r="1.7"/><circle cx="9.4" cy="12.9" r="1.7"/>
+                    <circle cx="0" cy="16" r="1.7"/><circle cx="-9.4" cy="12.9" r="1.7"/><circle cx="-15.2" cy="4.9" r="1.7"/><circle cx="-15.2" cy="-4.9" r="1.7"/><circle cx="-9.4" cy="-12.9" r="1.7"/>
+                  </g>
+                </g>
+              </defs>
+
+              <!-- 背景：やわらかな光と、遠くの丘 -->
+              <circle class="hf-sun" cx="244" cy="236" r="190" fill="url(#hfSun)"/>
+              <path d="M0 512 C 110 478 210 500 300 488 C 380 478 440 494 480 490 L480 580 L0 580 Z" fill="#e9f1e6"/>
+              <path d="M0 540 C 90 522 170 534 250 528 C 340 520 420 536 480 530 L480 580 L0 580 Z" fill="#dfeadc"/>
+
+              <!-- 草 -->
+              <g class="hf-grass" fill="url(#hfBlade)" opacity="0.75">
+                <path class="blade" style="--sd:7s; --sa:3deg" d="M48 580 C 44 548 52 516 68 494 C 60 520 58 552 58 580 Z"/>
+                <path class="blade" style="--sd:8s; --sa:-3deg" d="M70 580 C 74 552 70 528 58 508 C 76 526 82 552 80 580 Z"/>
+                <path class="blade" style="--sd:6.5s; --sa:2.5deg" d="M206 580 C 204 556 210 534 222 518 C 216 540 216 560 216 580 Z"/>
+                <path class="blade" style="--sd:7.5s; --sa:-2deg" d="M392 580 C 390 548 398 520 414 500 C 406 528 404 556 404 580 Z"/>
+                <path class="blade" style="--sd:8.5s; --sa:3deg" d="M414 580 C 418 556 414 534 402 516 C 420 532 426 556 424 580 Z"/>
+                <path class="blade" style="--sd:6.8s; --sa:-2.5deg" d="M440 580 C 440 560 446 542 458 530 C 452 548 450 564 450 580 Z"/>
+              </g>
+
+              <!-- 小さな花（左手前） -->
+              <g transform="translate(96 580)">
+                <g class="sway" style="--sd:7.2s; --sa:2.4deg">
+                  <path class="stem" style="--d:0.5s" d="M0 0 C -4 -40 8 -80 -2 -118" pathLength="1" stroke-width="1.8"/>
+                  <g transform="translate(1 -52) rotate(-28) scale(0.6)"><use class="leaf" href="#hfLeafShape" style="--d:1.3s"/></g>
+                  <g transform="translate(-2 -118) rotate(-10) scale(0.52)">
+                    <g class="head" style="--hd:5.4s">
+                      <g><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:2.0s"/></g>
+                      <g transform="rotate(72)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:2.08s"/></g>
+                      <g transform="rotate(144)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:2.16s"/></g>
+                      <g transform="rotate(216)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:2.24s"/></g>
+                      <g transform="rotate(288)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:2.32s"/></g>
+                      <circle class="core" style="--d:2.5s" r="7" fill="url(#hfCore)"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+
+              <!-- 左の花（アプリコット） -->
+              <g transform="translate(168 580)">
+                <g class="sway" style="--sd:8.4s; --sa:-1.8deg">
+                  <path class="stem" style="--d:0.3s" d="M0 0 C 6 -90 -14 -170 -40 -246" pathLength="1"/>
+                  <g transform="translate(2 -96) rotate(-24)"><use class="leaf" href="#hfLeafShape" style="--d:1.0s"/></g>
+                  <g transform="translate(-16 -176) rotate(-152) scale(0.8)"><use class="leaf" href="#hfLeafShape" style="--d:1.25s"/></g>
+                  <g transform="translate(-40 -246) rotate(-16) scale(0.96)">
+                    <g class="head" style="--hd:6.6s">
+                      <g><use class="pt" href="#hfPetal" fill="url(#hfPeach)" style="--d:1.75s"/></g>
+                      <g transform="rotate(72)"><use class="pt" href="#hfPetal" fill="url(#hfPeach)" style="--d:1.85s"/></g>
+                      <g transform="rotate(144)"><use class="pt" href="#hfPetal" fill="url(#hfPeach)" style="--d:1.95s"/></g>
+                      <g transform="rotate(216)"><use class="pt" href="#hfPetal" fill="url(#hfPeach)" style="--d:2.05s"/></g>
+                      <g transform="rotate(288)"><use class="pt" href="#hfPetal" fill="url(#hfPeach)" style="--d:2.15s"/></g>
+                      <use class="core" href="#hfStamens" style="--d:2.3s"/>
+                      <circle class="core" style="--d:2.3s" r="7" fill="url(#hfCore)"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+
+              <!-- つぼみ -->
+              <g transform="translate(296 580)">
+                <g class="sway" style="--sd:6.4s; --sa:2.6deg">
+                  <path class="stem" style="--d:0.6s" d="M0 0 C 4 -50 -6 -110 6 -166" pathLength="1" stroke-width="1.8"/>
+                  <g transform="translate(6 -166) rotate(8)">
+                    <g class="leaf" style="--d:1.6s">
+                      <path d="M0 0 C -9 -6 -11 -22 0 -32 C 11 -22 9 -6 0 0 Z" fill="url(#hfPink)"/>
+                      <path d="M0 0 C -8 -3 -11 -11 -8 -16 C -4 -10 -2 -5 0 0 Z M0 0 C 8 -3 11 -11 8 -16 C 4 -10 2 -5 0 0 Z" fill="#6ea58c"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+
+              <!-- 右の花（白〜ミントのアネモネ） -->
+              <g transform="translate(336 580)">
+                <g class="sway" style="--sd:9.2s; --sa:1.6deg">
+                  <path class="stem" style="--d:0.4s" d="M0 0 C -6 -90 10 -190 42 -282" pathLength="1"/>
+                  <g transform="translate(-2 -112) rotate(-156)"><use class="leaf" href="#hfLeafShape" style="--d:1.1s"/></g>
+                  <g transform="translate(16 -206) rotate(-34) scale(0.82)"><use class="leaf" href="#hfLeafShape" style="--d:1.35s"/></g>
+                  <g transform="translate(42 -282) rotate(14) scale(1.0)">
+                    <g class="head" style="--hd:7.2s">
+                      <g><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:1.9s"/></g>
+                      <g transform="rotate(45)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:1.96s"/></g>
+                      <g transform="rotate(90)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.02s"/></g>
+                      <g transform="rotate(135)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.08s"/></g>
+                      <g transform="rotate(180)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.14s"/></g>
+                      <g transform="rotate(225)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.2s"/></g>
+                      <g transform="rotate(270)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.26s"/></g>
+                      <g transform="rotate(315)"><use class="pt" href="#hfPetalRound" fill="url(#hfCream)" style="--d:2.32s"/></g>
+                      <circle class="core" style="--d:2.45s" r="11" fill="url(#hfCore)"/>
+                      <g class="core" style="--d:2.55s" fill="#c9823e" opacity="0.8">
+                        <circle cx="0" cy="-4" r="1.3"/><circle cx="4" cy="1" r="1.3"/><circle cx="-4" cy="1" r="1.3"/><circle cx="0" cy="4.5" r="1.3"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+
+              <!-- 中央の主役の花（桜色） -->
+              <g transform="translate(248 580)">
+                <g class="sway" style="--sd:10s; --sa:1.2deg">
+                  <path class="stem" style="--d:0.15s" d="M0 0 C -4 -110 16 -230 -6 -350" pathLength="1" stroke-width="2.6"/>
+                  <g transform="translate(-1 -136) rotate(-160)"><use class="leaf" href="#hfLeafShape" style="--d:0.9s"/></g>
+                  <g transform="translate(5 -232) rotate(-26) scale(0.92)"><use class="leaf" href="#hfLeafShape" style="--d:1.15s"/></g>
+                  <g transform="translate(-6 -350) rotate(-6) scale(1.22)">
+                    <g class="head" style="--hd:6s">
+                      <g><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:1.5s"/></g>
+                      <g transform="rotate(72)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:1.62s"/></g>
+                      <g transform="rotate(144)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:1.74s"/></g>
+                      <g transform="rotate(216)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:1.86s"/></g>
+                      <g transform="rotate(288)"><use class="pt" href="#hfPetal" fill="url(#hfPink)" style="--d:1.98s"/></g>
+                      <use class="core" href="#hfStamens" style="--d:2.15s"/>
+                      <circle class="core" style="--d:2.1s" r="7.5" fill="url(#hfCore)"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </svg>
+
+            <!-- 舞う花びら -->
+            <canvas class="floral-canvas" id="floral-canvas" aria-hidden="true"></canvas>
+          </div>
+          <figcaption class="hero-visual__caption">
+            <span class="hero-visual__brand">kahana — 新しい一歩を踏み出す場所</span>
+            <span>島根県出雲市（旧出雲市中心）</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. BRANCH GUIDE -->
+    <section class="section section--branch" id="branch">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <p class="eyebrow">Branch Guide</p>
+          <h2>安心してください、手段は二つあります。</h2>
+          <p class="section__desc">不登校・発達特性は訪問看護へ。妊活・産前産後・赤ちゃんの体のお悩みは整体院へ。受診が難しい場合の選択肢も用意しています。</p>
+        </div>
+
+        <div class="branch-grid">
+          <article class="branch-card branch-card--primary reveal">
+            <div>
+              <span class="badge badge--primary">訪問看護</span>
+              <h3>不登校・登校への不安</h3>
+              <p>学校に行けない、朝になると動けない、家庭だけでは対応が難しいと感じている方へ。</p>
+            </div>
+            <a class="card-link card-link--primary" href="homecare.html">
+              <span>訪問看護へ</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="branch-card branch-card--primary reveal">
+            <div>
+              <span class="badge badge--primary">訪問看護</span>
+              <h3>発達特性・育てにくさ</h3>
+              <p>こだわり、癇癪、集団生活の難しさ、親子関係のしんどさがある方へ。</p>
+            </div>
+            <a class="card-link card-link--primary" href="homecare.html">
+              <span>訪問看護へ</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="branch-card branch-card--secondary reveal">
+            <div>
+              <span class="badge badge--secondary">整体院</span>
+              <h3>妊活・産前産後</h3>
+              <p>妊活中の体づくり、妊娠中の不調、産後の骨盤や育児疲れが気になる方へ。</p>
+            </div>
+            <a class="card-link card-link--secondary" href="seitai.html">
+              <span>整体院へ</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="branch-card branch-card--secondary reveal">
+            <div>
+              <span class="badge badge--secondary">整体院</span>
+              <h3>赤ちゃんの体の悩み</h3>
+              <p>向き癖、抱っこ、体の使い方、発達の違和感などが気になる方へ。</p>
+            </div>
+            <a class="card-link card-link--secondary" href="seitai.html">
+              <span>整体院へ</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="branch-card branch-card--accent reveal">
+            <div>
+              <span class="badge badge--accent">整体院</span>
+              <h3>受診が難しい時の相談先</h3>
+              <p>病院受診を嫌がる、診断名をつけたくないなど、訪問看護につながる前の相談にも。</p>
+            </div>
+            <a class="card-link card-link--accent" href="seitai.html">
+              <span>整体院も見る</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="branch-card branch-card--consult reveal">
+            <div>
+              <span class="badge badge--primary">まず相談</span>
+              <h3>どちらかわからない</h3>
+              <p>お子さんのこと、ママ自身のこと、体のこと。今の状況から一緒に整理します。</p>
+            </div>
+            <button type="button" class="card-link card-link--primary" data-line-modal="homecare">
+              <span>LINEで相談</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PHOTO BAND -->
+    <section class="section photo-band-section" aria-label="kahanaの雰囲気">
+      <div class="photo-band reveal">
+        <figure class="photo-band__item photo-band__item--first">
+          <img src="assets/images/homecare-staff-smile.webp" alt="訪問看護スタッフの写真" loading="lazy">
+        </figure>
+        <figure class="photo-band__item">
+          <img src="assets/images/seitai-room-wide.webp" alt="整体院の院内写真" loading="lazy">
+        </figure>
+        <figure class="photo-band__item photo-band__item--last">
+          <img src="assets/images/seitai-treatment-baby.webp" alt="赤ちゃんへの施術の様子" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. HOME NURSING -->
+    <section class="section split-section" id="homecare">
+      <div class="split-section__text reveal">
+        <p class="eyebrow">Home Nursing</p>
+        <h2>0〜18歳のお子さんの、不登校・発達特性に。</h2>
+        <p>kahanaの訪問看護では、旧出雲市エリアを中心に、不登校や発達特性、登校や集団生活への不安があるお子さんをメインにサポートしています。</p>
+        <p>「外に出るのが難しい」「病院や相談機関につながる前に、家で関わってほしい」そんな時に、ご家庭へ訪問し、親子の状況に合わせて継続的に関わります。</p>
+        <div class="button-row">
+          <a class="button button--primary" href="homecare.html">訪問看護について詳しく見る</a>
+          <button type="button" class="button button--line" data-line-modal="homecare">LINEで相談する</button>
+        </div>
+      </div>
+
+      <div class="check-panel reveal">
+        <h3>このようなお悩みはありませんか？</h3>
+        <ul class="check-list">
+          <li>子どもが学校に行けない、登校に不安がある</li>
+          <li>病院への受診を子どもが嫌がっている</li>
+          <li>診断名をつけることに抵抗がある</li>
+          <li>発達特性について相談できる場所がほしい</li>
+          <li>親子関係がしんどくなっている</li>
+          <li>継続的に家で見守ってくれる人がほしい</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. GUIDANCE CARDS -->
+    <section class="section guidance-section">
+      <article class="guidance-card guidance-card--homecare reveal">
+        <div>
+          <p class="eyebrow eyebrow--primary">Home Nursing</p>
+          <h2>訪問看護につながれる方</h2>
+          <p>不登校、発達特性、登校や集団生活への不安など、0〜18歳のお子さんの生活や心の困りごとを中心に支援します。精神的につらさのあるママも相談できますが、サイト上ではお子さん支援を主軸に伝えます。</p>
+        </div>
+        <div class="guidance-card__action">
+          <a class="button button--primary" href="homecare.html">訪問看護の詳細を見る</a>
+        </div>
+      </article>
+
+      <article class="guidance-card guidance-card--seitai reveal">
+        <div>
+          <p class="eyebrow eyebrow--secondary">Seitai</p>
+          <h2>まずは整体院へ相談する</h2>
+          <p>病院受診が難しい、診断名をつけたくない、まずは子どもの体や発達の違和感を相談したい。そんな場合は、整体院から始める選択肢があります。</p>
+        </div>
+        <div class="guidance-card__action">
+          <a class="button button--secondary" href="seitai.html">整体院の詳細を見る</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. STAFF TRUST -->
+    <section class="section section--trust">
+      <div class="split-section split-section--reverse">
+        <div class="image-stack reveal">
+          <img src="assets/images/homecare-staff-woman.webp" alt="訪問看護スタッフ（女性）のプロフィール写真" loading="lazy">
+          <img src="assets/images/homecare-staff-man.webp" alt="訪問看護スタッフ（男性）のプロフィール写真" loading="lazy">
+        </div>
+        <div class="split-section__text reveal">
+          <p class="eyebrow">Staff</p>
+          <h2>相談できる人の顔が見える安心感。</h2>
+          <p>はじめて相談する時に大切なのは、「どんな人が話を聞いてくれるのか」がわかること。kahanaでは、親子の不安や体の悩みに寄り添ってきたスタッフが、丁寧にお話を伺います。</p>
+          <p>専門性だけでなく、話しやすさ、地域の中でのつながり、安心して相談できる空気を大切にしています。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SEITAI -->
+    <section class="section section--soft" id="seitai">
+      <div class="section__inner">
+        <div class="split-section split-section--align-center">
+          <div class="split-section__text reveal">
+            <p class="eyebrow eyebrow--secondary">Seitai</p>
+            <h2>妊活・産前産後・赤ちゃんは、整体院へ。</h2>
+            <p>妊活中の体づくり、妊娠中の不調、産後の骨盤や育児疲れ、赤ちゃんの体の使い方や発達の違和感に寄り添います。</p>
+            <p>訪問看護を利用したいけれど、受診が難しい、診断名に抵抗がある。そんな時も、まず整体院で相談できます。</p>
+            <div class="button-row">
+              <a class="button button--ghost" href="seitai.html">整体院について詳しく見る</a>
+            </div>
+          </div>
+
+          <div class="cta-panel reveal">
+            <img class="panel-image" src="assets/images/seitai-room.webp" alt="整体院の施術室" loading="lazy">
+            <h3>整体院へのご相談</h3>
+            <p>現在は枠を縮小しているため、まずはLINEでご相談ください。</p>
+            <button type="button" class="button button--secondary button--full" data-line-modal="seitai">整体院LINEで相談する</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. VALUES -->
+    <section class="section" id="values">
+      <div class="section__head reveal">
+        <p class="eyebrow">Values</p>
+        <h2>kahanaが大切にしている4つのこと</h2>
+      </div>
+      <div class="value-grid">
+        <article class="value-card reveal">
+          <span class="value-card__num" aria-hidden="true">01</span>
+          <h3>独りにしない</h3>
+          <p>不安や迷いを、家庭だけで抱え込まなくていいように。</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="value-card__num" aria-hidden="true">02</span>
+          <h3>安心・安全</h3>
+          <p>無理に答えを急がず、その人のペースを大切にします。</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="value-card__num" aria-hidden="true">03</span>
+          <h3>つながり</h3>
+          <p>親子、家族、地域、必要な支援とのつながりを整えます。</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="value-card__num" aria-hidden="true">04</span>
+          <h3>地域との循環</h3>
+          <p>旧出雲市を中心に、地域の中で安心して暮らせる支えを育てます。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. PHILOSOPHY -->
+    <section class="section philosophy-section">
+      <div class="philosophy-card reveal">
+        <p class="eyebrow">Philosophy</p>
+        <h2>健康ないのちが繋がり続ける地域を創る。</h2>
+        <p>kahanaが目指しているのは、困った時に誰かが見てくれることが当たり前にある地域です。訪問看護、整体、居場所、イベント、地域のつながりが、それぞれ別々ではなく、人が育つ場として循環していく未来を描いています。</p>
+        <div class="philosophy-keywords" aria-label="kahanaの理念キーワード">
+          <span>独りにしない</span>
+          <span>安心安全</span>
+          <span>みんなで子育て</span>
+          <span>地域との循環</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. REPRESENTATIVE MESSAGE -->
+    <section class="section representative-section">
+      <div class="representative-card reveal">
+        <div class="representative-card__image">
+          <img src="assets/images/profile.webp" alt="kahana代表 島津の写真" loading="lazy">
+        </div>
+        <div class="representative-card__body">
+          <p class="eyebrow">Message</p>
+          <h2>代表の声</h2>
+          <p class="representative-card__quote">「困った時に、ちゃんと見てくれる人がいる。」その安心を、地域の中に増やしていきたい。</p>
+          <p>kahanaは、人生の分岐点に立った時に「ひとりで抱えなくていい」と思える場所でありたいと考えています。</p>
+          <p>妊活、妊娠、産後、子育て、不登校、発達特性、心の不調。悩みの形は違っても、その奥には「誰かにわかってほしい」「安心して相談したい」という思いがあります。</p>
+          <p>私たちは、訪問看護や整体という枠を超えて、家庭や地域の中にあたたかいつながりを育てていきます。困った時に誰かが見てくれることが当たり前にある地域へ。kahanaは、その循環の入口でありたいと思っています。</p>
+          <p class="representative-card__name">代表　島津</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. VOICE -->
+    <section class="section section--voice" id="voice">
+      <div class="voice-head reveal">
+        <div>
+          <p class="eyebrow">Voice</p>
+          <h2>声を、次の一歩の読み物に。</h2>
+        </div>
+        <p>お客様の声は、効果を約束するためのものではありません。同じように迷っていた方が「相談してよかった」と感じた背景を、ブログのように読める形で掲載します。</p>
+      </div>
+
+      <div class="voice-list">
+        <article class="voice-card voice-card--photo reveal">
+          <div class="voice-card__media">
+            <img src="assets/images/homecare-staff-group.webp" alt="訪問看護スタッフの様子" loading="lazy">
+          </div>
+          <div class="voice-card__body">
+            <span class="badge badge--primary">訪問看護</span>
+            <h3>生活に新しい刺激が増え、母子共に喜んでいます</h3>
+            <p>切り替えができず発達面で不安がありましたが、訪問を始めてから少しずつできる場面も見られ、継続して訪問を続けたいと感じています。</p>
+          </div>
+        </article>
+
+        <article class="voice-card voice-card--photo reveal">
+          <div class="voice-card__media">
+            <img src="assets/images/homecare-staff-team.webp" alt="訪問看護チームのスタッフ写真" loading="lazy">
+          </div>
+          <div class="voice-card__body">
+            <span class="badge badge--primary">訪問看護</span>
+            <h3>家に来てもらえる形が、子どもの負担を少なくしてくれました</h3>
+            <p>初めての場所が苦手な子どもにとって、自宅で関われることは安心につながりました。親や学校の先生以外の大人との関わりも、大切な時間になっています。</p>
+          </div>
+        </article>
+
+        <article class="voice-card voice-card--photo reveal">
+          <div class="voice-card__media">
+            <img src="assets/images/homecare-staff-woman.webp" alt="親身に相談を聴く訪問看護スタッフ" loading="lazy">
+          </div>
+          <div class="voice-card__body">
+            <span class="badge badge--primary">訪問看護</span>
+            <h3>親自身の気持ちも大切にしてもらえることが嬉しいです</h3>
+            <p>子どものことに関心を持って関わってくださり、子育てする上で心強いです。親の気持ちも気にかけてもらえる感じがあり、安心できる存在になっています。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="voice-notice">※掲載内容は個人の感想です。支援や施術の結果を保証するものではありません。</p>
+      <div class="voice-more reveal">
+        <a class="button button--ghost" href="voice.html">
+          <span>お客様の声ブログを読む</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 12. FINAL CTA / CONTACT -->
+    <section class="section final-cta" id="contact">
+      <div class="final-cta__head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>迷っている段階でも、大丈夫です。</h2>
+        <p>「これは相談していいことなのかな」と思う段階でも構いません。お悩みの内容を伺い、訪問看護・整体院のどちらが合っているか一緒に整理します。</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-box contact-box--primary reveal">
+          <span class="badge badge--primary">Home Nursing</span>
+          <h3>訪問看護</h3>
+          <p>不登校・発達特性・ママの心の不調など</p>
+          <button type="button" class="button button--line button--full" data-line-modal="homecare">訪問看護のLINEで相談する</button>
+          <a class="tel-link" href="tel:07014989871">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>070-1498-9871</span>
+          </a>
+        </div>
+
+        <div class="contact-box contact-box--secondary reveal">
+          <span class="badge badge--secondary">Seitai</span>
+          <h3>整体院</h3>
+          <p>妊活・マタニティ・産後・赤ちゃんの体のお悩み</p>
+          <button type="button" class="button button--secondary button--full" data-line-modal="seitai">整体院のLINEで相談する</button>
+          <a class="tel-link tel-link--secondary" href="tel:09053771479">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>090-5377-1479</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__info">
+        <a href="index.html" class="site-footer__logo-link" aria-label="トップページへ戻る">
+          <img class="site-footer__logo-image" src="assets/images/kahana-logo-final.png" alt="KAHANA" width="210" height="48" loading="lazy">
+        </a>
+        <p class="site-footer__company">合同会社kahana</p>
+        <p>訪問看護対応エリア：旧出雲市（その他の地域もご相談ください）</p>
+        <p>〒693-0005 島根県出雲市天神町888-2 ラポール天神101</p>
+      </div>
+
+      <div class="site-footer__navs">
+        <nav class="footer-nav" aria-label="サービスメニュー">
+          <p class="footer-nav__title">サービス・ご案内</p>
+          <ul class="footer-nav__list">
+            <li><a href="homecare.html">訪問看護</a></li>
+            <li><a href="seitai.html">整体院</a></li>
+            <li><a href="voice.html">お客様の声</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="各種ポリシー">
+          <p class="footer-nav__title">各種ポリシー</p>
+          <ul class="footer-nav__list">
+            <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+            <li><a href="security-policy.html">情報セキュリティポリシー</a></li>
+            <li><a href="cancel-policy.html">キャンセルポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p class="copyright">&copy; 2026 kahana LLC.</p>
+      <a href="#top" class="back-to-top" aria-label="ページ上部へ戻る">
+        <span>トップへ戻る</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==================== FIXED BOTTOM CTA ==================== -->
+  <div class="fixed-cta" aria-label="固定お問い合わせ">
+    <button type="button" class="fixed-cta__button fixed-cta__button--primary" data-line-modal="homecare">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>訪問看護LINE</span>
+    </button>
+    <button type="button" class="fixed-cta__button fixed-cta__button--secondary" data-line-modal="seitai">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>整体院LINE</span>
+    </button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
